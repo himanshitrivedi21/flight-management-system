@@ -1,7 +1,0 @@
------ Flight Ticket -----
-Ticket ID: 76107
-Source: Mumbai
-Destination: Jaipur
-Class: Economy
-Price: 1700
--------------------------

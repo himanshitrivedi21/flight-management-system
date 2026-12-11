@@ -1,7 +1,0 @@
------ Flight Ticket -----
-Ticket ID: 93146
-Source: Mumbai
-Destination: Chennai
-Class: Bussiness
-Price: 17000
--------------------------
